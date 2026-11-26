@@ -224,26 +224,26 @@ const TIMELINE = [
    repo:   GitHub URL. Leave "" to hide the button.
    demo:   live page, report or slides. Leave "" to hide the button.
    tags:   used both as labels and as the filter buttons at the top.
-   note:   optional small caveat printed under the description.
+   note:   optional small caveat printed under the descripiton.
    --------------------------------------------------------------------------- */
 const PROJECTS = [
   {
     title: "Air pollution and land cover change in Romania, 2021–2023",
     year: "2026",
-    summary: "A WebGIS study of how land cover shifted across Romania between 2021 and 2023 and how those shifts line up with NO₂, PM2.5 and PM10 concentrations and the population exposed to them. The work combines several data sources and formats into one coherent story, published as a static web page with interactive layers.",
+    summary: "A WebGIS study of how land cover shifted across Romania between 2021 and 2023 and how those shifts line up with NO₂, PM2.5 and PM10 concentrations and the population exposed to them. Report published as a static web page with a summary of the methodology, results and interactive layers produced.",
     note: "Layers depend on the POLIMI GeoServer instance and may be unavailable.",
     image: "assets/projects/romania_map.jpg",
-    repo: "",
-    demo: "",
+    repo: "https://github.com/JoseVilaseca/gis-air-quality-mapping",
+    demo: "https://josevilaseca.github.io/gis-air-quality-mapping/",
     tags: ["QGIS", "ArcGIS", "Python", "OpenLayers", "JavaScript", "HTML/CSS", "WebGIS"]
   },
   {
-    title: "Flood mapping from SAR and multispectral imagery with machine learning",
+    title: "Flood mapping from SAR and multispectral imagery with machine learning in Veracruz, Mexico 2025",
     year: "2026",
     summary: "My introduction to machine learning for Earth observation. I started from the standard SAR change-threshold method for flood delineation, then used that binary mask as training labels over a co-registered multispectral image to train a Random Forest and a Support Vector Machine, and compared the three results.",
     image: "assets/projects/PortadaPresentacion.jpeg",
-    repo: "",
-    demo: "",
+    repo: "https://github.com/FernandoBarc/EarthObsAdv2026/blob/main/EarthObsAdv_Flood.ipynb",
+    demo: "https://github.com/FernandoBarc/EarthObsAdv2026/blob/main/EarthObsAdv_v2.pdf",
     tags: ["Google Earth Engine", "Python", "rasterio", "NumPy", "pandas", "scikit-learn", "SAR"]
   },
   {
@@ -258,14 +258,14 @@ const PROJECTS = [
   {
     title: "NDVI change analysis, western Milan",
     year: "2025",
-    summary: "A two-date comparison of the spectral signature of an area on the outskirts of Milan — water, scattered urban fabric, farmland and uncultivated green — using Sentinel-2 imagery from March and August 2025. The focus is NDVI as a proxy for vegetation health and how it correlates with the other Sentinel-2 bands.",
+    summary: "A two-date comparison of the spectral signature of an area on the outskirts of Milan; water, scattered urban fabric, farmland and uncultivated green. Using Sentinel-2 imagery from March and August 2023. The focus is NDVI as a proxy for vegetation health and how it correlates with the other Sentinel-2 bands.",
     image: "assets/projects/NDVIClassedMap.jpeg",
     repo: "",
     demo: "",
     tags: ["QGIS", "PyQGIS", "Python", "Sentinel-2", "NDVI"]
   },
   {
-    title: "Seasonal deformation of the Rio–Antirrio bridge",
+    title: "Seasonal deformation of the Rio–Antirrio bridge in Greece",
     year: "2026",
     summary: "A time-series analysis of Copernicus European Ground Motion Service measurements over the largest cable-stayed bridge of its kind in Europe. Stochastic interpolation separates signal from noise, Fourier harmonics capture the seasonal thermal response and polynomial interpolation gives the long-term trend, with each modelling choice backed by statistical tests.",
     image: "assets/projects/istockphoto-183851431-612x612.jpg",
