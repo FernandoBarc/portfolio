@@ -27,17 +27,14 @@ const PROFILE = {
   intro: [
     "Using data to understand the environment and take better decisions.",
     "The intend of this web is to showcase the latest projects I've worked on.",
-    "As of 2027 I'll be looking for roles to gain some experience on Earth Observation. If you interested on working with me send me an email or contact me through LinkedIn!.",
-//    "Spent four years running experiments in the laboratory and validating equipment, translating raw data into insights and data informed results. I am a MSc student in Geoinformatics Engineering at Politecnico di Milano, working on remote sensing, machine learning and spatial analysis.",
-//    "I am looking for roles in Earth observation, geospatial analytics and environmental data."
+    "As of 2027 I'll be looking for roles to gain some experience on Earth Observation. If you interested on working with me send me an email or contact me through LinkedIn!."
   ],
 
   // Small "acquisition metadata" strip under the intro. Edit freely.
   meta: [
     { label: "Based in", value: "Milan, Italy" },
     { label: "Coordinates", value: "45.4642° N, 9.1900° E" },
-    { label: "Status", value: "MSc 2025–2027 · open to internships" }
-    //{ label: "Languages", value: "ES native · EN C2 · IT B1" }
+    { label: "Status", value: "MSc 2025–2027 · open to internships" },
   ],
 
   // Three short cards under the intro. Delete the list to hide the section.
@@ -58,11 +55,11 @@ const PROFILE = {
   ],
 
   // Contact + links. Leave "" to hide a link.
-  email: "barcelataf@gmail.com",
-  // phone: "+39 352 057 4667",
+  email: "fernandojavier.barcelata@mail.polimi.it",
+  // phone: "",
   linkedin: "https://linkedin.com/in/fernando-barcelata-iec",
   github: "https://github.com/FernandoBarc", // e.g. "https://github.com/yourhandle"
-  cv: "assets/FernandoBarcelata_CV.pdf"   // drop your PDF here, or set to ""
+  cv: ""   // drop your PDF here, or set to ""
 };
 
 
@@ -228,14 +225,13 @@ const TIMELINE = [
    --------------------------------------------------------------------------- */
 const PROJECTS = [
   {
-    title: "Air pollution and land cover change in Romania, 2021–2023",
+    title: "Seasonal deformation of the Rio–Antirrio bridge in Greece",
     year: "2026",
-    summary: "A WebGIS study of how land cover shifted across Romania between 2021 and 2023 and how those shifts line up with NO₂, PM2.5 and PM10 concentrations and the population exposed to them. Report published as a static web page with a summary of the methodology, results and interactive layers produced.",
-    note: "Layers depend on the POLIMI GeoServer instance and may be unavailable.",
-    image: "assets/projects/romania_map.jpg",
-    repo: "https://github.com/JoseVilaseca/gis-air-quality-mapping",
-    demo: "https://josevilaseca.github.io/gis-air-quality-mapping/",
-    tags: ["QGIS", "ArcGIS", "Python", "OpenLayers", "JavaScript", "HTML/CSS", "WebGIS"]
+    summary: "A time-series analysis of Copernicus European Ground Motion Service measurements over the largest cable-stayed bridge of its kind in Europe. Stochastic interpolation separates signal from noise, Fourier harmonics capture the seasonal thermal response and polynomial interpolation gives the long-term trend, with each modelling choice backed by statistical tests.",
+    image: "assets/projects/istockphoto-183851431-612x612.jpg",
+    repo: "https://github.com/FernandoBarc/inSarRioAtirrio",
+    demo: "https://www.figma.com/deck/cIRSxpfNwyoQqsbYaHZQU6/Sin-t%C3%ADtulo?node-id=1-409&t=OmSp0MLyOW5iXzb9-1",
+    tags: ["MATLAB", "EGMS", "InSAR", "Time series", "Statistics"]
   },
   {
     title: "Flood mapping from SAR and multispectral imagery with machine learning in Veracruz, Mexico 2025",
@@ -265,13 +261,14 @@ const PROJECTS = [
     tags: ["QGIS", "PyQGIS", "Python", "Sentinel-2", "NDVI"]
   },
   {
-    title: "Seasonal deformation of the Rio–Antirrio bridge in Greece",
+    title: "Air pollution and land cover change in Romania, 2021–2023",
     year: "2026",
-    summary: "A time-series analysis of Copernicus European Ground Motion Service measurements over the largest cable-stayed bridge of its kind in Europe. Stochastic interpolation separates signal from noise, Fourier harmonics capture the seasonal thermal response and polynomial interpolation gives the long-term trend, with each modelling choice backed by statistical tests.",
-    image: "assets/projects/istockphoto-183851431-612x612.jpg",
-    repo: "",
-    demo: "",
-    tags: ["MATLAB", "EGMS", "InSAR", "Time series", "Statistics"]
+    summary: "A WebGIS study of how land cover shifted across Romania between 2021 and 2023 and how those shifts line up with NO₂, PM2.5 and PM10 concentrations and the population exposed to them. Report published as a static web page with a summary of the methodology, results and interactive layers produced.",
+    note: "Layers depend on the POLIMI GeoServer instance and may be unavailable.",
+    image: "assets/projects/romania_map.jpg",
+    repo: "https://github.com/JoseVilaseca/gis-air-quality-mapping",
+    demo: "https://josevilaseca.github.io/gis-air-quality-mapping/",
+    tags: ["QGIS", "ArcGIS", "Python", "OpenLayers", "JavaScript", "HTML/CSS", "WebGIS"]
   },
   {
     title: "Home server on a Raspberry Pi",

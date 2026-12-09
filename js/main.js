@@ -55,8 +55,8 @@ function renderProfile() {
   document.getElementById("hero-intro").innerHTML =
     PROFILE.intro.map(p => `<p>${esc(p)}</p>`).join("");
 
-  document.getElementById("hero-meta").innerHTML = PROFILE.meta
-    .map(m => `<div><dt>${esc(m.label)}</dt><dd>${esc(m.value)}</dd></div>`).join("");
+  // document.getElementById("hero-meta").innerHTML = PROFILE.meta
+  //   .map(m => `<div><dt>${esc(m.label)}</dt><dd>${esc(m.value)}</dd></div>`).join("");
 
   // Focus cards
   const focus = document.getElementById("focus-grid");
