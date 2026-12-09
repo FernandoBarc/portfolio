@@ -27,7 +27,7 @@ const PROFILE = {
   intro: [
     "Using data to understand the environment and take better decisions.",
     "The intend of this web is to showcase the latest projects I've worked on.",
-    "As of 2026-2027 I'll be looking for roles to gain some experience on Earth Observation. If you interested on working with me send me an email or contact me through LinkedIn!.",
+    "As of 2027 I'll be looking for roles to gain some experience on Earth Observation. If you interested on working with me send me an email or contact me through LinkedIn!.",
 //    "Spent four years running experiments in the laboratory and validating equipment, translating raw data into insights and data informed results. I am a MSc student in Geoinformatics Engineering at Politecnico di Milano, working on remote sensing, machine learning and spatial analysis.",
 //    "I am looking for roles in Earth observation, geospatial analytics and environmental data."
   ],
