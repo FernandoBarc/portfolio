@@ -141,8 +141,8 @@ function projectCard(p) {
     : `<div class="placeholder">Add image · assets/projects/</div>`;
 
   const links = [];
-  if (p.repo) links.push(`<a href="${esc(p.repo)}" target="_blank" rel="noopener">GitHub ↗</a>`);
-  if (p.demo) links.push(`<a href="${esc(p.demo)}" target="_blank" rel="noopener">Report ↗</a>`);
+  if (p.repo) links.push(`<a href="${esc(p.repo)}" target="_blank" rel="noopener">Code ↗</a>`);
+  if (p.demo) links.push(`<a href="${esc(p.demo)}" target="_blank" rel="noopener">Deliverable ↗</a>`);
   // Placeholder shown while a repo link is still missing.
   if (!links.length) links.push(`<a href="#" aria-disabled="true" title="Add the repo URL in js/data.js">GitHub · add link</a>`);
 

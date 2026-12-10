@@ -247,8 +247,8 @@ const PROJECTS = [
     year: "2025",
     summary: "A supervised land-cover map of the Province of Palermo from Landsat 8 Collection 2 Level-2 imagery, classifying forest, agriculture, urban and water for the first half of 2025. The workflow covers cloud masking, scaling, NDVI computation, training sample generation, Random Forest training and post-classification cleaning, validated with confusion matrices and producer's, user's and overall accuracies.",
     image: "assets/projects/PalermoLCC_v2.png",
-    repo: "",
-    demo: "",
+    repo: "https://code.earthengine.google.com/2cac6e5b720bca070b5002105b283108",
+    demo: "https://github.com/FernandoBarc/PalermoSupervisedLC",
     tags: ["Google Earth Engine", "Landsat 8", "Random Forest", "Classification"]
   },
   {
@@ -256,8 +256,8 @@ const PROJECTS = [
     year: "2025",
     summary: "A two-date comparison of the spectral signature of an area on the outskirts of Milan; water, scattered urban fabric, farmland and uncultivated green. Using Sentinel-2 imagery from March and August 2023. The focus is NDVI as a proxy for vegetation health and how it correlates with the other Sentinel-2 bands.",
     image: "assets/projects/NDVIClassedMap.jpeg",
-    repo: "",
-    demo: "",
+    repo: "https://github.com/FernandoBarc/MilanNDVI",
+    demo: "https://github.com/FernandoBarc/MilanNDVI/blob/main/11026049_Lab_1.docx",
     tags: ["QGIS", "PyQGIS", "Python", "Sentinel-2", "NDVI"]
   },
   {
